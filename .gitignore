@@ -83,7 +83,6 @@ memory/L4_raw_sessions/*
 !memory/adb_ui.py
 
 # Keychain
-!memory/keychain.py
 
 # Vision / OCR / UI detection tools
 !memory/ocr_utils.py

@@ -1,3 +1,11 @@
+---
+skill: autonomous_operation
+domain: agent_core
+version: "1.0"
+tags: [autonomous, agent-loop, decision]
+cc_quick: "自主行动框架 — 长期任务持续执行/进度报告/自动决策"
+cc_keywords: ["自主行动", "持续运行", "自动执行", "无监督模式"]
+---
 # 自主行动 SOP
 
 ⚠️ **路径警告**：autonomous_reports 在 temp/ 下，用`./autonomous_reports/`访问，**不是**`../memory/autonomous_reports/`或`../autonomous_reports/`！TODO在cwd下。

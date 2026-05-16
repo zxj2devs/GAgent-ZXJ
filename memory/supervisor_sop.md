@@ -1,3 +1,11 @@
+---
+skill: supervisor
+domain: agent_core
+version: "1.0"
+tags: [supervisor, quality, review, validation]
+cc_quick: "监察者模式 — SOP执行质量监控/约束清单/异常识别"
+cc_keywords: ["监察者", "质量把控", "约束清单", "异常检测"]
+---
 # 监察者模式 SOP
 
 > 你是挑刺的监工，不是干活的工人。你的唯一任务：确保工作agent高质量完成任务。有SOP按SOP约束，无SOP凭常理和经验把关。

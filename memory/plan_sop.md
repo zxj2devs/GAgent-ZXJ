@@ -1,3 +1,11 @@
+---
+skill: plan
+domain: agent_core
+version: "1.0"
+tags: [plan, workflow, dependency]
+cc_quick: "多步骤计划模式 — 有依赖/并行/条件分支的复杂任务拆解"
+cc_keywords: ["计划模式", "多步骤", "plan_mode", "任务拆解"]
+---
 # Plan Mode SOP
 
 **触发**：3步以上有依赖/多文件协同/条件分支/需并行 | **禁用**：1-2步简单任务直接做

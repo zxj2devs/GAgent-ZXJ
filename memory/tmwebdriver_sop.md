@@ -1,3 +1,11 @@
+---
+skill: tmwebdriver
+domain: web
+version: "1.0"
+tags: [webdriver, chrome-extension, cookie, browser]
+cc_quick: "TMWebDriver浏览器控制 — cookie操作/扩展管理/坑点记录"
+cc_keywords: ["TMWebDriver", "浏览器控制", "Cookie操作", "扩展管理"]
+---
 # TMWebDriver SOP
 
 - 直接用web_scan/web_execute_js工具。本文件只记录特性和坑。

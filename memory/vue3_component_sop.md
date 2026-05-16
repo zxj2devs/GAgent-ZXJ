@@ -1,3 +1,11 @@
+---
+skill: vue3_component
+domain: web
+version: "1.0"
+tags: [vue3, component, dom, event]
+cc_quick: "Vue3自定义组件操作 — dispatchEvent限制/原生事件链绕过"
+cc_keywords: ["Vue3组件", "DOM操作", "自定义组件", "事件绑定"]
+---
 # Vue 3 自定义组件 JS 操作 SOP
 
 ## 问题

@@ -1,3 +1,11 @@
+---
+skill: vision
+domain: vision
+version: "1.0"
+tags: [vision, screenshot, api, window]
+cc_quick: "Vision API使用 — 截图→API识别→结构化输出/窗口枚举"
+cc_keywords: ["Vision API", "截图识别", "窗口枚举", "图像分析"]
+---
 # Vision API SOP
 
 ## ⚠️ 前置规则（必须遵守）

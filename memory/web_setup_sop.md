@@ -1,3 +1,11 @@
+---
+skill: web_setup
+domain: system
+version: "1.0"
+tags: [web-setup, initialization, web-tools]
+cc_quick: "Web工具链初始化 — web_scan/web_execute_js首次配置"
+cc_keywords: ["Web工具", "初始化", "web_scan配置", "浏览器工具"]
+---
 # Web 工具链初始化执行 SOP
 
 若 web_scan 和 web_execute_js 已测试可用，无需执行此 SOP。

@@ -1,3 +1,11 @@
+---
+skill: ljqCtrl
+domain: hardware
+version: "1.0"
+tags: [mouse, coordinates, dpi, control]
+cc_quick: "ljqCtrl坐标控制 — DPI缩放/鼠标操作/坐标转换"
+cc_keywords: ["坐标控制", "鼠标操作", "DPI缩放", "ljqCtrl"]
+---
 # ljqCtrl 使用与坐标转换 SOP
 
 > **must call update working ckp**：`ljqCtrl一律使用物理坐标｜禁pyautogui｜操作前先gw激活窗口`

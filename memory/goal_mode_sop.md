@@ -1,3 +1,11 @@
+---
+skill: goal_mode
+domain: agent_core
+version: "1.0"
+tags: [goal, open-ended, autonomous]
+cc_quick: "开放目标模式 — 无明确终点的持续优化/长期任务"
+cc_keywords: ["开放目标", "持续优化", "时间预算", "自动化迭代"]
+---
 # Goal Mode SOP
 
 ## 何时使用

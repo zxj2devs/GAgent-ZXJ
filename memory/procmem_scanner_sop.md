@@ -1,3 +1,11 @@
+---
+skill: procmem_scanner
+domain: debug
+version: "1.0"
+tags: [memory-scan, hex, process, debug]
+cc_quick: "进程内存扫描 — Hex/字符串匹配/LLM辅助分析内存上下文"
+cc_keywords: ["内存扫描", "进程内存", "Hex搜索", "内存分析"]
+---
 # Memory Scanner SOP
 
 ## 1. 快速开始
